@@ -6,8 +6,8 @@
         xmlns:local="clr-namespace:Pokemon"
         mc:Ignorable="d"
         Title="MainWindow" Height="600" Width="400">
-    <Grid>
-        <Grid Margin="20" Background="SandyBrown"><!-- ROWS for card section-->
+    
+        <Grid Margin="20" Background="PowderBlue"><!-- ROWS for card section-->
             <Grid.RowDefinitions>
                 <RowDefinition Height="Auto"/> <!-- Header-->
                 <RowDefinition Height="2*"/> <!-- PICTURE-->
@@ -24,43 +24,130 @@
                 <ColumnDefinition Width="Auto"/>
                 
             </Grid.ColumnDefinitions>
+        <!-- HEADER -->
+        <Grid Grid.Row="0" Grid.ColumnSpan="3" Margin="6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/><!-- NAME-->
+                <ColumnDefinition Width="*"/><!-- SPACE-->
+                <ColumnDefinition Width="Auto"/><!-- HP-->
+            </Grid.ColumnDefinitions>
             
-            <!-- HEADER-->
-            <Border Grid.Row="0" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-                <TextBlock Text="HEADER" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <!--Name-->
+            <Border Grid.Column="0" BorderBrush="black" BorderThickness="1" Margin="2" Padding="5">
+                <TextBlock Text="Name" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            </Border>
+            <!-- Empty space-->
+            <Border Grid.Column="1" BorderBrush="Black" BorderThickness="1" Margin="2" Padding="5">
+                <TextBlock Text="empty" VerticalAlignment="Center" HorizontalAlignment="Center"/>
 
             </Border>
-            <!-- PICTURE AREA -->
-            <Border Grid.Row="1" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-                <Rectangle Width="200" Height="200" Fill="DarkGray" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                
-            </Border>
-            <!-- SUB INFO-->
-            <Border Grid.Row="2" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-                <TextBlock Text="SUB INFO" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-            </Border>
-            
-            <!-- MOVE 1-->
-            <Border Grid.Row="3" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-                <TextBlock Text="MOVE 1" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                
+            <!-- HP -->
+            <Border Grid.Column="2" BorderBrush="Black" BorderThickness="1" Margin="2" Padding="5">
+                <TextBlock Text="HP" VerticalAlignment="Center" HorizontalAlignment="Center"/>
 
-            </Border>
-            <!-- MOVE 2-->
-            <Border Grid.Row="4" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-                <TextBlock Text="MOVE 2" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-
-            </Border>
-            <!-- WEAK RESIST FLEE-->
-            <Border Grid.Row="5" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-                <TextBlock Text="WEAK / RESIST / RETREAT" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                
-
-            </Border>
-            <!-- FOOTER-->
-            <Border Grid.Row="6" Grid.ColumnSpan="3" Margin="5" BorderBrush="Black" BorderThickness="1">
-                <TextBlock Text="FOOTER" HorizontalAlignment="Center" VerticalAlignment="Center"/>
             </Border>
         </Grid>
-    </Grid>
+            <!-- IMAGE ROW 1-->
+        <Border Grid.Row="1" Grid.ColumnSpan="3" Margin="6" BorderBrush="Black" BorderThickness="1" Background="WhiteSmoke">
+            <Rectangle Width="220" Height="220" Fill="LightGoldenrodYellow" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+            <!-- Sub info -->
+        <Border Grid.Row="2" Grid.ColumnSpan="3" Margin="6" BorderBrush="black" BorderThickness="1" >
+            <TextBlock Text="Sub info / NO / POKEMON TYPE HT WT " TextAlignment="Center"/>
+        </Border>
+            <!--Attacke1 ROW 3-->
+        <Grid Grid.Row="3" Grid.ColumnSpan="3" Margin="6" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/> <!-- ATTACK HEADER-->
+                <RowDefinition Height="Auto"/> <!-- ATTACK DESCRIPTION-->
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>  <!-- ICON-->
+                <ColumnDefinition Width="*"/>     <!-- NAME-->
+                <ColumnDefinition Width="Auto"/>  <!-- DAMAGE-->
+            </Grid.ColumnDefinitions>
+            
+            <!--Header ROW -->
+            <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="ICON"/>
+
+            </Border>
+            <Border Grid.Row="0" Grid.Column="1" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2" >
+                <TextBlock Text="ATTACK NAME" TextAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="0" Grid.Column="2" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="DMG"/>
+            </Border>
+            
+            <!-- description row-->
+            <Border Grid.Row="1" Grid.ColumnSpan="3" Grid.Column="0" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2" >
+                <TextBlock Text="ATTACK DESCRIPTION GOES HERE, SHORT RULES AFFECT LIFE YAYAYAYAYAYA" TextWrapping="Wrap"/>
+            </Border>
+        </Grid>
+
+        <!-- ATTACK 2 ROW 4-->
+            <Grid Grid.Row="4" Grid.ColumnSpan="3" Margin="6">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="auto"/>
+
+                </Grid.ColumnDefinitions>
+                <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
+                    <TextBlock Text="ICON"/>
+                </Border>
+                <Border Grid.Row="0" Grid.Column="1" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
+                    <TextBlock Text="ATTACK NAME" TextAlignment="Center"/>
+                </Border>
+                <Border Grid.Row="0" Grid.Column="2" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
+                    <TextBlock Text="DMG" TextAlignment="Center"/>
+                </Border>
+            <Border Grid.Row="1" Grid.ColumnSpan="3" BorderBrush="black" BorderThickness="1" Padding="6" Margin="2">
+                <TextBlock Text="BLABLABLBLALBLABLBALBABLALLLBABL" TextAlignment="Center"/>
+            </Border>
+                
+        </Grid>   
+            <!-- WEAK / RESIST / RETREAT-->
+        <Grid Grid.Row="5" Grid.ColumnSpan="3" Margin="6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Column="0" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="WEAKNESS"/>
+            </Border>
+            <Border Grid.Column="1" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="RESISTANCE"/>
+            </Border>
+            <Border Grid.Column="2" BorderBrush="black" BorderThickness="1" Padding=" 5" Margin="2">
+                <TextBlock Text="RETREAT"/>
+            </Border>
+        </Grid>
+            
+            <!-- FOOTER-->
+        <Grid Grid.Row="6" Grid.ColumnSpan="3" Margin="6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="auto"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2" >
+                <TextBlock Text="# / SET"/>
+            </Border>
+            <Border Grid.Column="1" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="COPYRIGHT TEXT"/>
+            </Border>
+            <Border Grid.Column="2" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
+                <TextBlock Text="BLABLA BLA BLABLA" TextWrapping="Wrap"/>
+            </Border>
+            
+        </Grid>
+            
+        </Grid>
+    
 </Window>
