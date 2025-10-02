@@ -34,26 +34,26 @@
             
             <!--Name-->
             <Border Grid.Column="0" BorderBrush="black" BorderThickness="1" Margin="2" Padding="5">
-                <TextBlock Text="Name" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="NameTextBlock"  Text="Name" VerticalAlignment="Center" HorizontalAlignment="Center"/>
             </Border>
             <!-- Empty space-->
             <Border Grid.Column="1" BorderBrush="Black" BorderThickness="1" Margin="2" Padding="5">
-                <TextBlock Text="empty" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                <Button Content="Choose Pokemon" Click="OpenSelectionWindowClick"/>
 
             </Border>
             <!-- HP -->
             <Border Grid.Column="2" BorderBrush="Black" BorderThickness="1" Margin="2" Padding="5">
-                <TextBlock Text="HP" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="HPTextBlock" Text="HP" VerticalAlignment="Center" HorizontalAlignment="Center"/>
 
             </Border>
         </Grid>
             <!-- IMAGE ROW 1-->
         <Border Grid.Row="1" Grid.ColumnSpan="3" Margin="6" BorderBrush="Black" BorderThickness="1" Background="WhiteSmoke">
-            <Rectangle Width="220" Height="220" Fill="LightGoldenrodYellow" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <Rectangle x:Name="ImageRectangle" Width="220" Height="220" Fill="LightGoldenrodYellow" HorizontalAlignment="Center" VerticalAlignment="Center"/>
         </Border>
             <!-- Sub info -->
         <Border Grid.Row="2" Grid.ColumnSpan="3" Margin="6" BorderBrush="black" BorderThickness="1" >
-            <TextBlock Text="Sub info / NO / POKEMON TYPE HT WT " TextAlignment="Center"/>
+            <TextBlock x:Name="SubInfoName" Text="Sub info / NO / POKEMON TYPE HT WT " TextAlignment="Center"/>
         </Border>
             <!--Attacke1 ROW 3-->
         <Grid Grid.Row="3" Grid.ColumnSpan="3" Margin="6" >
@@ -69,19 +69,19 @@
             
             <!--Header ROW -->
             <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
-                <TextBlock Text="ICON"/>
+                <TextBlock x:Name="Attack1IconTextBlock" Text="ICON"/>
 
             </Border>
             <Border Grid.Row="0" Grid.Column="1" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2" >
-                <TextBlock Text="ATTACK NAME" TextAlignment="Center"/>
+                <TextBlock x:Name="Attack1NameTextBlock" Text="ATTACK NAME" TextAlignment="Center"/>
             </Border>
             <Border Grid.Row="0" Grid.Column="2" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
-                <TextBlock Text="DMG"/>
+                <TextBlock x:Name="Attack1DMGTextBlock" Text="DMG"/>
             </Border>
             
             <!-- description row-->
             <Border Grid.Row="1" Grid.ColumnSpan="3" Grid.Column="0" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2" >
-                <TextBlock Text="ATTACK DESCRIPTION GOES HERE, SHORT RULES AFFECT LIFE YAYAYAYAYAYA" TextWrapping="Wrap"/>
+                <TextBlock x:Name="Attack1DescriptionTextBlock" Text="ATTACK DESCRIPTION GOES HERE, SHORT RULES AFFECT LIFE YAYAYAYAYAYA" TextWrapping="Wrap"/>
             </Border>
         </Grid>
 
@@ -98,16 +98,16 @@
 
                 </Grid.ColumnDefinitions>
                 <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2">
-                    <TextBlock Text="ICON"/>
+                    <TextBlock x:Name="Attack2Icon" Text="ICON"/>
                 </Border>
                 <Border Grid.Row="0" Grid.Column="1" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
-                    <TextBlock Text="ATTACK NAME" TextAlignment="Center"/>
+                    <TextBlock x:Name="Attack2NameTextBlock" Text="ATTACK NAME" TextAlignment="Center"/>
                 </Border>
                 <Border Grid.Row="0" Grid.Column="2" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
-                    <TextBlock Text="DMG" TextAlignment="Center"/>
+                    <TextBlock x:Name="Attack2DMGTextBlock" Text="DMG" TextAlignment="Center"/>
                 </Border>
             <Border Grid.Row="1" Grid.ColumnSpan="3" BorderBrush="black" BorderThickness="1" Padding="6" Margin="2">
-                <TextBlock Text="BLABLABLBLALBLABLBALBABLALLLBABL" TextAlignment="Center"/>
+                <TextBlock x:Name="Attack2DescriptionTextBlock" Text="BLABLABLBLALBLABLBALBABLALLLBABL" TextAlignment="Center"/>
             </Border>
                 
         </Grid>   
@@ -119,13 +119,13 @@
                 <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
             <Border Grid.Column="0" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
-                <TextBlock Text="WEAKNESS"/>
+                <TextBlock x:Name="WeaknessTextBlock" Text="WEAKNESS"/>
             </Border>
             <Border Grid.Column="1" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
-                <TextBlock Text="RESISTANCE"/>
+                <TextBlock x:Name="ResistanceTextBlock" Text="RESISTANCE"/>
             </Border>
             <Border Grid.Column="2" BorderBrush="black" BorderThickness="1" Padding=" 5" Margin="2">
-                <TextBlock Text="RETREAT"/>
+                <TextBlock x:Name="RetreatTextBlock" Text="RETREAT"/>
             </Border>
         </Grid>
             
@@ -137,13 +137,13 @@
                 <ColumnDefinition Width="auto"/>
             </Grid.ColumnDefinitions>
             <Border Grid.Column="0" BorderBrush="Black" BorderThickness="1" Padding="5" Margin="2" >
-                <TextBlock Text="# / SET"/>
+                <TextBlock x:Name="SetNumberTextBlock" Text="# / SET"/>
             </Border>
             <Border Grid.Column="1" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
-                <TextBlock Text="COPYRIGHT TEXT"/>
+                <TextBlock x:Name="CopyrightTextBlock" Text="COPYRIGHT TEXT"/>
             </Border>
             <Border Grid.Column="2" BorderBrush="black" BorderThickness="1" Padding="5" Margin="2">
-                <TextBlock Text="BLABLA BLA BLABLA" TextWrapping="Wrap"/>
+                <TextBlock x:Name="FooterTextTextBlock" Text="BLABLA BLA BLABLA" TextWrapping="Wrap"/>
             </Border>
             
         </Grid>
